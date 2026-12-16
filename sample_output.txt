@@ -1,0 +1,46 @@
+Initialized 3 teams.
+Team 0 capacity set to 150.
+Team 1 capacity set to 30.
+Team 2 capacity set to 200.
+Request S1 added to SUPPLY queue.
+Request S2 added to SUPPLY queue.
+Request S3 added to SUPPLY queue.
+Request R1 added to RESCUE queue.
+Request R2 added to RESCUE queue.
+Request R3 added to RESCUE queue.
+SUPPLY QUEUE:
+S1 Hatay Water 30 4
+S2 Malatya Food 80 2
+S3 Adiyaman Medicine 15 5
+RESCUE QUEUE:
+R1 Hatay 4 HIGH 5
+R2 Kahramanmaras 10 MEDIUM 3
+R3 Gaziantep 2 LOW 2
+Team 0 assigned 3 requests (3 SUPPLY, 0 RESCUE), total workload 125.
+TEAM 0 STACK:
+S3 Adiyaman Medicine 15 5
+S2 Malatya Food 80 2
+S1 Hatay Water 30 4
+SUPPLY QUEUE:
+RESCUE QUEUE:
+R1 Hatay 4 HIGH 5
+R2 Kahramanmaras 10 MEDIUM 3
+R3 Gaziantep 2 LOW 2
+Overload on Team 1: rolling back mission.
+SUPPLY QUEUE:
+RESCUE QUEUE:
+R2 Kahramanmaras 10 MEDIUM 3
+R3 Gaziantep 2 LOW 2
+R1 Hatay 4 HIGH 5
+Request R3 removed from queues.
+Error: Request X9 not found.
+Team 0 dispatched with workload 125.
+Error: Team 1 has no active mission.
+Team 2 assigned 2 requests (0 SUPPLY, 2 RESCUE), total workload 32.
+TEAM 2 STACK:
+R1 Hatay 4 HIGH 5
+R2 Kahramanmaras 10 MEDIUM 3
+Team 2 dispatched with workload 32.
+SUPPLY QUEUE:
+RESCUE QUEUE:
+System cleared.
